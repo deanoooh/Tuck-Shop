@@ -59,7 +59,7 @@ McVities Pink Digestives 232g,Stock Cupboard,0.69,2.25,"=IF(OR(C58="" ,D58=""),"
 Cadbury Snack! Shortcake,Chocolate,0.30,,"=IF(OR(C59="" ,D59=""),"",ROUND(D59-C59,2))",No,
 Cadbury Darkmilk 90g,Chocolate,1.30,1.75,"=IF(OR(C60="" ,D60=""),"",ROUND(D60-C60,2))",No,
 King Pot Noodle,Stock Cupboard,1.25,1.40,"=IF(OR(C61="" ,D61=""),"",ROUND(D61-C61,2))",No,
-Cadbury Dairy Milk Caramel Nibbles 100g,Chocolate,1.25,2.00,"=IF(OR(C62="" ,D62=""),"",ROUND(D62-C62,2))",No,
+Wrigley's Extra Peppermint Sugarfree Chewing Gum 10's,Stock Cupboard,0.65,0.73,"=IF(OR(C62="" ,D62=""),"",ROUND(D62-C62,2))",No,
 Cadbury Twirl Bites 100g,Chocolate,1.25,2.00,"=IF(OR(C63="" ,D63=""),"",ROUND(D63-C63,2))",No,
 Cadbury Bitsa Wispa 100g,Chocolate,1.25,2.00,"=IF(OR(C64="" ,D64=""),"",ROUND(D64-C64,2))",No,
 Candy Kittens Treets Crunchy Corn,Snacks,1.31,2.20,"=IF(OR(C65="" ,D65=""),"",ROUND(D65-C65,2))",No,
