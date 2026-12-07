@@ -75,7 +75,10 @@ Kallø Caramel Popped Corn Cakes,Stock Cupboard,1.50,3.00,"=IF(OR(C74="" ,D74=""
 Kallø Cinanamon Popped Corn Cakes,Stock Cupboard,1.50,3.00,"=IF(OR(C75="" ,D75=""),"",ROUND(D75-C75,2))",No,
 Kallø Sweet and Salty Popped Corn Cakes,Stock Cupboard,1.50,3.00,"=IF(OR(C76="" ,D76=""),"",ROUND(D76-C76,2))",No,
 Love Corn - Sweet & Salty 20g,Snacks,0.50,,"=IF(OR(C77="" ,D77=""),"",ROUND(D77-C77,2))",No,
-Doritos 3D Crunch Nacho Cheese,Snacks,1.00,1.35,"=IF(OR(C78="" ,D78=""),"",ROUND(D78-C78,2))",No,
+Eat Real Hummus Chips,Snacks,0.35,,"=IF(OR(C78="" ,D78=""),"",ROUND(D78-C78,2))",No,
 Exceptional Gianduja,Chocolate,1.50,2.30,"=IF(OR(C79="" ,D79=""),"",ROUND(D79-C79,2))",No,
 Exceptional Costa Rican Ground Coffee,Drinks,2.50,3.98,"=IF(OR(C80="" ,D80=""),"",ROUND(D80-C80,2))",No,
-
+Eat Real Lentil Chips,Snacks,0.35,,"=IF(OR(C81="" ,D81=""),"",ROUND(D81-C81,2))",No,
+Eat Real Quinoa Chips,Snacks,0.35,,"=IF(OR(C82="" ,D82=""),"",ROUND(D82-C82,2))",No,
+Proper Chips Barbecue,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))",No,
+Proper Chips Salt & Vinegar,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))",No,
