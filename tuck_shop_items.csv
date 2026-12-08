@@ -83,3 +83,4 @@ Eat Real Quinoa Chips,Snacks,0.35,,"=IF(OR(C82="" ,D82=""),"",ROUND(D82-C82,2))"
 Proper Chips Barbecue,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))",No,
 Proper Chips Salt & Vinegar,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))",No,
 Proper Corn Sweet & Salty,Snacks,0.35,,"=IF(OR(C84="" ,D84=""),"",ROUND(D84-C84,2))",No,
+Lindt Santa Advent Calendar,Chocolate,3.99,8.50,"=IF(OR(C86="" ,D86=""),"",ROUND(D86-C86,2))",Yes,
