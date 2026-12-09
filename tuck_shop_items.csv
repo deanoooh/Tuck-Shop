@@ -84,3 +84,5 @@ Proper Chips Barbecue,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))"
 Proper Chips Salt & Vinegar,Snacks,0.35,,"=IF(OR(C83="" ,D83=""),"",ROUND(D83-C83,2))",No,
 Proper Corn Sweet & Salty,Snacks,0.35,,"=IF(OR(C84="" ,D84=""),"",ROUND(D84-C84,2))",No,
 Lindt Santa Advent Calendar,Chocolate,3.99,8.50,"=IF(OR(C86="" ,D86=""),"",ROUND(D86-C86,2))",Yes,
+Pringles Salt & Vinegar Named Tubes - Emma/George/Samuel,Snacks,1.60,,"=IF(OR(C87="" ,D87=""),"",ROUND(D87-C87,2))",No,
+Pringles Texas BBQ Sauce Named Tube - Ben,Snacks,1.60,2.50,"=IF(OR(C87="" ,D87=""),"",ROUND(D87-C87,2))",No,
